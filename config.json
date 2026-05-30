@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailutringify",
+        "uuid": 8518080,
+        "checksum": "xx2yw"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
